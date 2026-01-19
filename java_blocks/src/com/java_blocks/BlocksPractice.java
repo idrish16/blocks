@@ -15,8 +15,10 @@ public class BlocksPractice {
 	    }
 
 	    public static void main(String[] args) {
-
+	    	
+            // print .......
 	        System.out.println("4. Main Method");
+	        //create object
 	        BlocksPractice obj1 = new BlocksPractice();
 	        
 	        System.out.println("----- Second Object -----");
